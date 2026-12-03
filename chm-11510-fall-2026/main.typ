@@ -43,3 +43,4 @@
 #include "sections/10-solutions-biomolecules/23.typ"
 #include "sections/11-colligative-properties/24.typ"
 #include "sections/12-gases/25.typ"
+#include "sections/12-gases/26.typ"

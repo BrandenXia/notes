@@ -44,3 +44,4 @@
 #include "sections/11-colligative-properties/24.typ"
 #include "sections/12-gases/25.typ"
 #include "sections/12-gases/26.typ"
+#include "sections/13-nuclear-chemistry/27.typ"

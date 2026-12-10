@@ -20,3 +20,4 @@ Strong Force: The attractive force (nuclear binding energy) that keeps the nucle
 - #ce[e-]: Electron capture, $space_(-1)^0ce("e")$ = electron
 - $gamma$: Gamma radiation, $space_0^0 gamma$, a photon, no charge, no mass
 - $n$: Neutron, $space_0^1ce("n")$
+- $p$: Proton, $space_1^1ce("p")$

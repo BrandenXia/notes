@@ -18,6 +18,6 @@ Example:
 - Simple Cubic: 1 atom per unit cell, 52% occupancy
   - $a=2r$
 - Body-Centered Cubic: 2 atoms per unit cell, 68% occupancy
-  - $A = 4 \/ sqrt(3) r$
+  - $a = 4 \/ sqrt(3) r$
 - Face-Centered Cubic: 4 atoms per unit cell, 74% occupancy
-  - $A=sqrt(8)r$
+  - $a=sqrt(8)r$
